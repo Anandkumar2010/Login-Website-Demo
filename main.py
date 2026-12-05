@@ -34,6 +34,8 @@ while True:
 
 # Prepare the set of punctuation characters accepted as special symbols.
 special_symbols = set(string.punctuation)
+
+# Keep asking until the password meets all three basic requirements.
 while True:
     password = input("Create a Strong Password which contains atleast one Number and one Special charecter: ")
     if password == "":
