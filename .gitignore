@@ -1,0 +1,6 @@
+# Local account records; this demo stores passwords in plain text.
+users.txt
+
+# Python-generated files.
+__pycache__/
+*.py[cod]
