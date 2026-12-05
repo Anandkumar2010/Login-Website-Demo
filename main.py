@@ -10,7 +10,7 @@ if os.path.exists("users.txt"):
     with open("users.txt", "r") as file:
         for line in file:
             # Look for a saved username in each account record.
-            if "User_Name: " in line:
+            if "User Name: " in line:
                 saved_username = line.split("User Name: ")[1].split(",")[0].strip()
                 if saved_username and saved_username not in all_user_names:
                     all_user_names.append(saved_username)
